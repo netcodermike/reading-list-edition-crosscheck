@@ -1,0 +1,46 @@
+{
+  "expected": [
+    {
+      "isbn": "0-306-40615-2",
+      "title": "Coastal Survey Notes",
+      "edition": "First"
+    },
+    {
+      "isbn": "978-0-13-110362-7",
+      "title": "Field Computing",
+      "edition": "Second"
+    },
+    {
+      "isbn": "978 0 201 61622 4",
+      "title": "Tidal Sketchbook",
+      "edition": "First"
+    },
+    {
+      "isbn": "0-306-40615-3",
+      "title": "Shoreline Index",
+      "edition": "First"
+    }
+  ],
+  "catalog": [
+    {
+      "isbn": "9780306406157",
+      "title": " coastal survey notes ",
+      "edition": "first"
+    },
+    {
+      "isbn": "9780131103627",
+      "title": "Field Computing",
+      "edition": "Second"
+    },
+    {
+      "isbn": "0-13-110362-8",
+      "title": "Field Computing",
+      "edition": "First"
+    },
+    {
+      "isbn": "9780306406158",
+      "title": "Corrupt record",
+      "edition": "First"
+    }
+  ]
+}
