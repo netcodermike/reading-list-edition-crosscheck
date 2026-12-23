@@ -21,3 +21,9 @@ Title and edition comparisons ignore letter case and surrounding whitespace. A c
 
 After building, run `python check.py` with Python 3.11 or newer.
 The checks cover the sample, edge cases, and invalid inputs.
+
+## Report field `duplicateCatalogIsbns`
+
+Sorted ISBN-13 identifiers appearing more than once after converting valid ISBN-10 entries.
+
+Every JSON object must have unique field names, including nested records.
